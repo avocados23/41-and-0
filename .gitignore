@@ -1,0 +1,5 @@
+.stathead-auth.json
+.venv/
+data/stathead_player_seasons/
+__pycache__/
+
